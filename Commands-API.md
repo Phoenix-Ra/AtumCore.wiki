@@ -10,9 +10,9 @@ So, as u can see it looks almost the same as the default bukkit command API.
 
 What is usage and description?
 
-They are used for automatic creation of /[command] help commands!
+They are used for automatic creation of '/[command] help' command!
 You no longer need to care about it.
-Besides that, the /[command] reload  is automatically created.
+Besides that, the '/[command] reload'  is automatically created as well.
 It simply uses AtumPlugin#reload() method
 
 
