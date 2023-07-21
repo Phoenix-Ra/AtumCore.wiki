@@ -33,7 +33,9 @@ getEventManager()
 
 ## ConfigManager
 Powerful manager allowing u to not to care about the config files logic.
-We will get back to that later, cause it require more info to provide.
+
+[Learn more](https://github.com/Phoenix-Ra/AtumCore/wiki/Config-API)
+
 
 getConfigManager()
 
