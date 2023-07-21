@@ -1,0 +1,1 @@
+[More about AtumPlugin](https://github.com/Phoenix-Ra/AtumCore/wiki/AtumPlugin-class-detailed)
