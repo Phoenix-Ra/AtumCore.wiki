@@ -48,5 +48,5 @@ In order for atum plugin to work properly,
 You can leave them empty.
 
 
-Thats it! The only thing that is left is to add plugin.yml and you can test it!
+Thats it! The only thing that is left is to add plugin.yml and then you can test it!
 
