@@ -14,7 +14,7 @@ Use Lists.newArrayList() or Lists.of() for your convenience.
 ![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/6a0784b8-1aa4-475b-8714-9454208def4e)
 
 * loadPluginCommands() - the same for this, but commands
-
+[Learn More](https://github.com/Phoenix-Ra/AtumCore/wiki/Commands-API)
 
 ## Scheduler
 More convenient methods than from bukkit, especially if you are using kotlin.
