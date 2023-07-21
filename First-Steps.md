@@ -30,3 +30,12 @@ Maven:
 	    <version>{version}</version>
 	</dependency>
 ```
+
+## #2 Create the main class
+
+AtumCore replaces the JavaPlugin class from bukkit with its own.
+To be able to use all major lib features it has to be a parent of your main class.
+
+![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/b35e53f3-04ca-414f-8115-bb79f99f637e)
+
+
