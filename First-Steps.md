@@ -11,7 +11,7 @@ repositories {
      maven { url 'https://jitpack.io' }
 }
 dependencies { 
-    compileOnly 'com.github.Phoenix-Ra:AtumCore:v{version}'
+    compileOnly 'com.github.Phoenix-Ra:AtumCore:{version}'
 }
 ```
 
@@ -27,6 +27,6 @@ Maven:
 	<dependency>
 	    <groupId>com.github.Phoenix-Ra</groupId>
 	    <artifactId>AtumCore</artifactId>
-	    <version>v{version}</version>
+	    <version>{version}</version>
 	</dependency>
 ```
