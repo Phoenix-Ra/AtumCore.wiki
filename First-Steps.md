@@ -37,6 +37,7 @@ AtumCore has its own version of the JavaPlugin class from bukkit.
 
 To be able to use all major lib features it has to be a parent of your main class.
 
-![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/b35e53f3-04ca-414f-8115-bb79f99f637e)
+![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/37c300e5-c82c-418e-8cce-5348ee3fa6fa)
+
 
 
