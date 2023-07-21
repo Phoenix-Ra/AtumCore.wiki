@@ -40,5 +40,8 @@ To be able to use all major lib features it has to be a parent of your main clas
 ![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/37c300e5-c82c-418e-8cce-5348ee3fa6fa)
 
 ## #3 Add resources
-In order for atum plugin to work properly, you have to add the **config.yml** and **lang.yml** files for the resources folder
+The last step
+
+In order for atum plugin to work properly,
+ you need to add the **config.yml** and **lang.yml** files for the resources folder
 
