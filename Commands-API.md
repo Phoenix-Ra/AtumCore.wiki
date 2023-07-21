@@ -22,4 +22,14 @@ First of all, of course add it to the plugin.yml
 Then, open ur main class and override the following method: AtumPlugin#loadPluginCommands()
 
 
+## NotifyNull
+
+It is pretty useful feature to simplify your code and make it look less messy.
+
+Usage Examples:
+
+![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/9eda8fdc-e967-4bad-984c-2dcb0fe27447)
+
+
+
 
