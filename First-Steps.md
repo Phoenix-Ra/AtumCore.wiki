@@ -1,4 +1,5 @@
-#1 Add AtumCore as a dependency
+## #1 Add AtumCore as a dependency
+
 {version} replace with tag from the [releases](https://github.com/Phoenix-Ra/AtumCore/releases)
 Use tag ending with '-old' for versions below 1.13.
 For versions 1.17+ use standard one
