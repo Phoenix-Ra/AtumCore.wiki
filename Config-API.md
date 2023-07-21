@@ -3,7 +3,7 @@ Here you will find the information how to take advantage of using the AtumCore c
 
 As you have probably already noticed the library has its own Config class, with more methods to use
 
-## Getting started
+## Basics
 How to create new config file?
 
 AtumAPI.getInstance().createLoadableConfig()
