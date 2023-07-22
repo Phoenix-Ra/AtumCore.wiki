@@ -52,4 +52,4 @@ You can leave them empty.
 Thats it! The only thing that is left is to add plugin.yml and then you can test it!
 
 
-[More about AtumPlugin](https://github.com/Phoenix-Ra/AtumCore/wiki/AtumPlugin-class-detailed)
+[More about AtumPlugin class](https://github.com/Phoenix-Ra/AtumCore/wiki/AtumPlugin-class-detailed)
