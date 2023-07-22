@@ -21,3 +21,9 @@ Use ConfigManager
 ![image](https://github.com/Phoenix-Ra/AtumCore/assets/53151806/886d6426-fde7-4a42-bc7f-4fe68fe6ecab)
 
 
+
+Hey! Where the Config#getConfigurationSection method?!
+
+No worries, it has been renamed to a more meaningful name - getSubsection()
+
+
