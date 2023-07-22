@@ -44,7 +44,7 @@ To be able to use all major lib features it has to be a parent of your main clas
 The last step
 
 In order for atum plugin to work properly,
- you need to add the **config.yml** and **lang.yml** files for the resources folder.
+ you need to add the **config.yml** and **lang.yml** files to the resources folder.
 
 You can leave them empty.
 
