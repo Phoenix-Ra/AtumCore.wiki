@@ -5,5 +5,5 @@ This method is also called after AtumPlugin#handleEnable()
 so, if you activate the task there, it will simply run once.
 
 
-Use AtumPlugin#getScheduler() istead of Bukkit#getPluginManager#run...
+Use AtumPlugin#getScheduler() istead of Bukkit#getScheduler#run...
 that class has more convenient methods to work with tasks, especially if you use Kotlin
